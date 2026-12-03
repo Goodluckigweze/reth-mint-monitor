@@ -1,0 +1,69 @@
+{
+  "generated_at_utc": "2026-12-03T09:55:09+00:00",
+  "rpc_endpoint_used": "https://ethereum-rpc.publicnode.com",
+  "rocket_storage": "0x1d8f8f00cfa6758d7bE78336684788Fb0ee0Fa46",
+  "resolved_addresses": {
+    "rocketDepositPool": "0xce15294273cfb9d9b628f4d61636623decdf4fdc",
+    "rocketTokenRETH": "0xae78736cd615f374d3085123a210448e74fc6393",
+    "rocketDAOProtocolSettingsDeposit": "0x227be8dd01df8ad9bed0178e4f8cec2996c5c365"
+  },
+  "reth_address_matches_official_docs": true,
+  "raw_onchain": {
+    "block_number": "26548849",
+    "block_timestamp": "1796291699",
+    "reth_address_matches_official_docs": "True",
+    "deposit_pool_balance_wei": "336320333442741935",
+    "deposit_pool_user_balance_wei": "-2687663679666557258065",
+    "deposit_pool_excess_balance_wei": "0",
+    "deposit_pool_maximum_deposit_amount_wei": "6021503663679666557258065",
+    "queue_total": "672",
+    "queue_express": "214",
+    "queue_standard": "458",
+    "deposits_enabled": "True",
+    "minimum_deposit_wei": "10000000000000000",
+    "maximum_deposit_pool_size_wei": "6000000000000000000000000",
+    "deposit_fee_wei": "500000000000000",
+    "protocol_rate_wei": "1176879713910283867",
+    "reth_total_supply_wei": "300919664461733346750829"
+  },
+  "derived": {
+    "timestamp_utc": "2026-12-03T09:55:09+00:00",
+    "block_number": 26548849,
+    "block_timestamp_utc": "2026-12-03T09:54:59+00:00",
+    "deposit_pool_balance_eth": 0.3363203334427419,
+    "deposit_pool_user_balance_eth": -2687.663679666557,
+    "deposit_pool_excess_balance_eth": 0.0,
+    "deposit_pool_cap_eth": 6000000.0,
+    "pool_utilization_pct": 5.6053388907123655e-06,
+    "pool_headroom_eth": 5999999.663679667,
+    "deposits_enabled": true,
+    "min_deposit_eth": 0.01,
+    "max_deposit_amount_eth": 6021503.663679667,
+    "deposit_fee_pct": 0.05,
+    "queue_total": 672,
+    "queue_express": 214,
+    "queue_standard": 458,
+    "protocol_rate_eth_per_reth": 1.1768797139102838,
+    "reth_total_supply": 300919.66446173337,
+    "market_price_eth_coingecko": 1.175513,
+    "market_price_usd_coingecko": 1787.99,
+    "market_price_eth_dexscreener": 1.1434,
+    "premium_discount_pct": -0.11613029727080004,
+    "reth_supply_change_since_prev": null
+  },
+  "market_sources": {
+    "coingecko": {
+      "eth": 1.175513,
+      "usd": 1787.99,
+      "source": "CoinGecko token_price (ethereum, by contract)"
+    },
+    "dexscreener": {
+      "eth": 1.1434,
+      "pair": "0x553e9C493678d8606d6a5ba284643dB2110Df823",
+      "dex": "uniswap",
+      "liquidity_usd": 490104.24,
+      "source": "DexScreener token-pairs (best rETH/WETH pair by liquidity)"
+    }
+  },
+  "alerts": []
+}
